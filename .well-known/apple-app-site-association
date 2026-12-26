@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "37KN2NU488.com.dids1901.unwind",
+          "37KN2NU488.com.dids1901.unwind.preview",
+          "37KN2NU488.com.dids1901.unwind.dev"
+        ],
+        "components": [
+          { "/": "/app", "comment": "Link do cartao de compartilhar: abre o perfil (?u=) ou a lista (?l=)" },
+          { "/": "/app/" }
+        ]
+      }
+    ]
+  }
+}

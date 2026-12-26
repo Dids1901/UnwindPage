@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dids1901.unwind.preview",
+      "sha256_cert_fingerprints": [
+        "EA:38:AE:08:03:4A:39:19:62:C9:F1:92:D9:83:AB:3C:8D:34:B2:86:82:59:A5:A6:8F:1C:D3:1F:C5:AA:3D:AE"
+      ]
+    }
+  }
+]
