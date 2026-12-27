@@ -1,6 +1,22 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dids1901.unwind",
+      "sha256_cert_fingerprints": [
+        "97:2A:11:18:3B:4B:A7:69:21:8C:40:C1:C7:A1:A4:7C:AD:8B:E0:49:1D:09:91:10:CF:9A:88:63:15:FB:4C:BE",
+        "F6:B4:6A:DA:DD:A0:17:BC:C0:83:D1:43:36:BD:C7:BE:89:5F:90:BE:F1:A1:B0:08:62:90:3C:44:B2:1D:A0:31",
+        "E5:5F:4B:12:C4:CE:CC:CF:EF:E8:9D:E6:97:95:E6:16:85:2C:4B:FB:D0:74:A9:5E:88:2E:11:4D:51:29:24:B2"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.dids1901.unwind.preview",
